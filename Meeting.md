@@ -16,11 +16,11 @@ Development
 # Meeting 2
 2/2/2024
 ------------
-Introduction: Waiting for more progress for conventions and references
-Overall Description: Mostly done, potential class diagram. Restraints to be completed
-System Features: Check Out and Return Items features need to be fleshed out
-Nonfunctional Requirements: Mykenzie seems to have mostly completed this section
-Other Requirements: TBD
+* Introduction: Waiting for more progress for conventions and references
+* Overall Description: Mostly done, potential class diagram. Restraints to be completed
+* System Features: Check Out and Return Items features need to be fleshed out
+* Nonfunctional Requirements: Mykenzie seems to have mostly completed this section
+* Other Requirements: TBD
 
 Questions for class:
 * Should we be doing more in the repository? Specifically in relation to the SRS document
