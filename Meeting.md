@@ -1,7 +1,7 @@
 # Meeting 1
 1/26/2024
 -----------
-Meeting length: 25 minutes
+Meeting length: 25 minutes\
 SRS Document
 * Introduction: Justin
 * Overall Description: Qua
