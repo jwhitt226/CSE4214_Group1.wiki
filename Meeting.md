@@ -1,6 +1,7 @@
 # Meeting 1
 1/26/2024
 -----------
+Meeting length: 25 minutes
 SRS Document
 * Introduction: Justin
 * Overall Description: Qua
@@ -16,6 +17,7 @@ Development
 # Meeting 2
 2/2/2024
 ------------
+Meeting length: 35 minutes
 * Introduction: Waiting for more progress for conventions and references
 * Overall Description: Mostly done, potential class diagram. Restraints to be completed
 * System Features: Check Out and Return Items features need to be fleshed out
