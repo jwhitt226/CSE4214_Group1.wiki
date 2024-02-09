@@ -29,6 +29,12 @@ Questions for class:
 * References?
 * Should we be including class diagrams in the SRS document
  
+# Meeting 3
+2/9/24
+-------------
+Meeting length: 10 minutes
+Made Trello team
+Plan to distribute workload in class on Monday 2/12
 
 
 
