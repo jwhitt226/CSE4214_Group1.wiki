@@ -40,7 +40,7 @@ Questions for class:
 # Meeting 4
 2/16/2024
 -------------
-Meeting length: 
+Meeting length: 30 minutes
 * Everyone is making good progress on respective diagrams
 * Diagram progress will be being uploaded to Trello as completed
 * Architectural Design Diagram and Component Diagram to be worked on in class on Monday 2/16 
