@@ -30,11 +30,18 @@ Questions for class:
 * Should we be including class diagrams in the SRS document
  
 # Meeting 3
-2/9/24
+2/9/2024
 -------------
-Meeting length: 10 minutes
-Made Trello team
-Plan to distribute workload in class on Monday 2/12
+* Meeting length: 10 minutes
+* Made Trello team
+* Plan to distribute workload in class on Monday 2/12
 
 
+# Meeting 4
+2/16/2024
+-------------
+Meeting length: 
+* Everyone is making good progress on respective diagrams
+* Diagram progress will be being uploaded to Trello as completed
+* Architectural Design Diagram and Component Diagram to be worked on in class on Monday 2/16 
 
