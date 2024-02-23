@@ -45,3 +45,10 @@ Meeting length: 30 minutes
 * Diagram progress will be being uploaded to Trello as completed
 * Architectural Design Diagram and Component Diagram to be worked on in class on Monday 2/16 
 
+# Meeting 5
+2/23/2024
+-------------
+Meeting length: 20 minutes
+* Prefer to have everything done before spring break
+* Previous role assignments are still okay
+* Wait to evaluate further goals until class on Monday 2/26
