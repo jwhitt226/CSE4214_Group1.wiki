@@ -52,3 +52,15 @@ Meeting length: 20 minutes
 * Prefer to have everything done before spring break
 * Previous role assignments are still okay
 * Wait to evaluate further goals until class on Monday 2/26
+
+# Meeting 6
+3/1/2024
+-------------
+Meeting length: 40 minutes
+* Back end coding has begun
+* Make sure we are using diagrams as guide for development
+* Justin to make databases & tables
+* Sprint 3 Checkpoint 1 due Sunday
+* Landyn to spearhead CSS styles file
+* Kayjay working on HTML files
+* Sprint 3 Checkpoint 1 due Sunday 3/3; meeting again Sunday evening
