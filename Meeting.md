@@ -64,3 +64,15 @@ Meeting length: 40 minutes
 * Landyn to spearhead CSS styles file
 * Kayjay working on HTML files
 * Sprint 3 Checkpoint 1 due Sunday 3/3; meeting again Sunday evening
+
+# Meeting 7
+3/10/2024
+-------------
+Meeting length: 16 minutes
+* Having some trouble with Django
+* Lots of progress on front end
+* Sprint 3 Checkpoint 2 due tonight
+* Document mostly done
+* Lots of work to be done over spring break
+* Meeting again later this week to check in
+
