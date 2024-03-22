@@ -76,3 +76,13 @@ Meeting length: 16 minutes
 * Lots of work to be done over spring break
 * Meeting again later this week to check in
 
+# Meeting 8
+3/22/2024
+-------------
+Meeting length: 15 minutes
+* Django needs to be totally fleshed out
+* Listings, Individual Item listing, and Admin page needed
+* Also adjustments to account editing pages
+* About page being finished
+* Documentation to begin on Monday
+* Planning test cases also to start this weekend
