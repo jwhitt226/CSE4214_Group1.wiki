@@ -22,7 +22,7 @@ The buyer should be able to provide payment information.
 The buyer should be able to checkout cart.
 ## Test Case 10
 The buyer should be able to return product(s) that have been purchased.
-# Seller Actions Feature
+# Seller's Actions Feature
 ## Test Case 11
 The seller should be able to add a listing for a product.
 ## Test Case 12
