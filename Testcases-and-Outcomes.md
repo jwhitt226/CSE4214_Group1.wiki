@@ -11,3 +11,14 @@ The admin should be able to login using their account's username and password.
 The buyer should be able to apply to be a seller.
 ## Test Case 5
 All users should be able to logout.
+# Buyer search, buy, and return products from different sellers.
+## Test Case 6
+The buyer should be able to search the listings available.
+## Test Case 7
+The buyer should be able to add product to cart.
+## Test Case 8
+The buyer should be able to provide payment information.
+## Test Case 9
+The buyer should be able to checkout cart.
+## Test Case 10
+The buyer should be able to return product(s) that have been purchased.
