@@ -86,3 +86,18 @@ Meeting length: 15 minutes
 * About page being finished
 * Documentation to begin on Monday
 * Planning test cases also to start this weekend
+
+# Meeting 9
+4/5/2024
+-------------
+Meeting length: 25 minutes
+* Functionality needed
+* Compare and Admin needed for Sprint 4
+* Justin on Login
+* Kayjay working on cart
+* Landyn working on compare
+* Make adjustments to SRS document
+* Mykenzie and Qua working on seller related functionality
+* Prioritize assignment requirements
+* Full functionality by next Friday
+* Progress meeting Wed April 10th @ 6:00 pm
