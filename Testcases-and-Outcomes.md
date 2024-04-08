@@ -33,7 +33,7 @@ The seller should be able to remove a listing.
 The seller should be able to receive return confirmation.
 ## Test Case 15
 The seller should be able to receive order confirmation.
-#Admin's Action Features
+# Admin's Action Features
 ## Test Case 16
 The admin should be able to approve users.
 ## Test Case 17
