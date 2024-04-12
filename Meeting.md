@@ -101,3 +101,17 @@ Meeting length: 25 minutes
 * Prioritize assignment requirements
 * Full functionality by next Friday
 * Progress meeting Wed April 10th @ 6:00 pm
+
+# Meeting 10
+4/12/2024
+-------------
+Meeting length: 56 minutes
+* Test cases are coming along
+* Login should be done
+* Register up next for Justin
+* Compare is done
+* Cart and checkout is done
+* Return needs to be done, Kayjay will be working
+* Seller Page needs add/remove listing
+* Ask TA if Django admin functionality is enough
+* Presentation structure: login and show functionality of particular account type
