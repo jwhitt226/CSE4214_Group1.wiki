@@ -62,7 +62,7 @@ Meeting length: 40 minutes
 * Justin to make databases & tables
 * Sprint 3 Checkpoint 1 due Sunday
 * Landyn to spearhead CSS styles file
-* Kayjay working on HTML files
+* Kenneth working on HTML files
 * Sprint 3 Checkpoint 1 due Sunday 3/3; meeting again Sunday evening
 
 # Meeting 7
@@ -94,7 +94,7 @@ Meeting length: 25 minutes
 * Functionality needed
 * Compare and Admin needed for Sprint 4
 * Justin on Login
-* Kayjay working on cart
+* Kenneth working on cart
 * Landyn working on compare
 * Make adjustments to SRS document
 * Mykenzie and Qua working on seller related functionality
@@ -111,7 +111,7 @@ Meeting length: 56 minutes
 * Register up next for Justin
 * Compare is done
 * Cart and checkout is done
-* Return needs to be done, Kayjay will be working
+* Return needs to be done, Kenneth will be working
 * Seller Page needs add/remove listing
 * Ask TA if Django admin functionality is enough
 * Presentation structure: login and show functionality of particular account type
